@@ -1,0 +1,68 @@
+{
+  "name": "@unfloned/deepkit-next",
+  "version": "0.0.1",
+  "description": "Run Deepkit in Next.js (Webpack) — runtime reflection, ORM, DI, HTTP/RPC controllers",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/unfloned/deepkit-next.git"
+  },
+  "keywords": [
+    "deepkit",
+    "nextjs",
+    "webpack",
+    "runtime-types",
+    "orm",
+    "rpc",
+    "dependency-injection"
+  ],
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./server": {
+      "types": "./dist/server.d.ts",
+      "default": "./dist/server.js"
+    },
+    "./instrumentation": {
+      "types": "./dist/instrumentation.d.ts",
+      "default": "./dist/instrumentation.js"
+    },
+    "./api-route": {
+      "types": "./dist/api-route.d.ts",
+      "default": "./dist/api-route.js"
+    },
+    "./bridge": {
+      "types": "./dist/bridge.d.ts",
+      "default": "./dist/bridge.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "dev": "tsc -p tsconfig.json --watch"
+  },
+  "peerDependencies": {
+    "@deepkit/app": "^1.0.19",
+    "@deepkit/http": "^1.0.19",
+    "@deepkit/injector": "^1.0.19",
+    "@deepkit/rpc": "^1.0.19",
+    "@deepkit/type-compiler": "^1.0.0",
+    "next": ">=15.0.0",
+    "typescript": "^5.0.0",
+    "ws": "^8.20.0"
+  },
+  "devDependencies": {
+    "@deepkit/type-compiler": "^1.0.19",
+    "@types/node": "^22.0.0",
+    "@types/ws": "^8.18.1",
+    "next": "^16.0.0",
+    "typescript": "^5.5.0",
+    "webpack": "^5.0.0"
+  }
+}

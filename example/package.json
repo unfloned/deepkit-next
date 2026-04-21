@@ -1,0 +1,32 @@
+{
+  "name": "deepkit-next-example",
+  "version": "0.0.1",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --webpack",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "@unfloned/deepkit-next": "file:..",
+    "@deepkit/app": "^1.0.19",
+    "@deepkit/core": "^1.0.19",
+    "@deepkit/framework": "^1.0.19",
+    "@deepkit/http": "^1.0.19",
+    "@deepkit/injector": "^1.0.19",
+    "@deepkit/orm": "^1.0.19",
+    "@deepkit/rpc": "^1.0.19",
+    "@deepkit/sqlite": "^1.0.19",
+    "@deepkit/type": "^1.0.19",
+    "next": "^16.0.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@deepkit/type-compiler": "^1.0.19",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "typescript": "^5.5.0"
+  }
+}
